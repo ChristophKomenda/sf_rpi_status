@@ -94,3 +94,8 @@ if __name__ == '__main__':
 
 
 from .system_metrics import get_extended_system_metrics
+
+from .health_metrics import (
+    get_pressure_metrics,
+    get_throttling_metrics,
+)
